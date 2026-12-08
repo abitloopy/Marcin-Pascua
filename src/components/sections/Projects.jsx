@@ -66,6 +66,15 @@ const projectsData = [
     subtitle: "A smart scholarship recommendation platform that matches students with tailored academic opportunities based on eligibility criteria, streamlined applications, and real-time tracking.",
     badge: ["React", "Supabase", "Tailwind CSS"],
     link: null
+  },
+  {
+    image: "/beedget.png",
+    title: "Beedget",
+    year: "2025",
+    category: "Web Dev",
+    subtitle: "Developed a desktop budgeting application in C# and .NET that logs income and expenses, organizes them into spending categories, and updates the running balance with every entry. Built spending summaries and category reports to help users track where their money goes and see when they are close to their budget limits.",
+    badge: ["C#", ".NET", "SQL Server Management Studio (SSMS)"],
+    link: null
   }
 ];
 

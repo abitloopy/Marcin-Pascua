@@ -56,6 +56,9 @@ export default function TechBadge({ name }) {
     if (t.includes("c#")) {
       return <i className="fa-solid fa-code text-purple-600 text-[10px]"></i>;
     }
+    if (t.includes(".net")) {
+      return <i className="fa-solid fa-cubes text-[#512BD4] text-[10px]"></i>;
+    }
     if (t.includes("sql")) {
       return <i className="fa-solid fa-database text-red-600 text-[10px]"></i>;
     }
