@@ -113,7 +113,7 @@ export default function AboutMe() {
 
                     {/* Description */}
                     <p className="text-xs sm:text-sm text-gray-700 leading-relaxed mt-3">
-                      Collaborated with a senior UI/UX designer as part of Genuinexs' Philippines-based design team to enhance the user experience and visual design of the myDoktora platform, while contributing to web and mobile beta testing.
+                      Collaborated with a senior UI/UX designer as part of myDoktora’s Philippines-based team to design user-centered web and mobile interfaces for the Community, Telehealth, and Creator Studio platforms. Also conducted cross-platform QA testing to resolve usability and UI issues, and crafted visual and promotional assets for marketing initiatives including the Scholarship Program.
                     </p>
                   </div>
                 </div>

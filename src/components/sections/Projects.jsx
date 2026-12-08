@@ -8,7 +8,7 @@ const projectsData = [
     image: "/recap.png",
     title: "RECAP",
     year: "2026",
-    category: "Front-End",
+    category: "Web Dev",
     subtitle: "Led the UI/UX design and frontend development of a mobile-responsive Quiz Bowl management system using React and Supabase. The platform automates answer recognition and scoring via Computer Vision, OCR, and CNN technologies, featuring intuitive event workflows, real-time participant monitoring, and live leaderboard updates.",
     badge: ["Computer Vision", "OCR", "CNN", "React", "Supabase"],
     link: "https://www.kaja-recap.online/"
@@ -26,7 +26,7 @@ const projectsData = [
     image: "/chishore-pic.png",
     title: "Chishore",
     year: "2026",
-    category: "Front-End",
+    category: "Web Dev",
     subtitle: "Developed a responsive yacht booking website with a modern user interface, enabling users to explore luxury yachts, browse destinations, and book charter experiences through an intuitive and engaging frontend experience.",
     badge: ["HTML", "CSS", "JavaScript", "React"],
     link: "https://chishore.vercel.app/"
@@ -41,10 +41,19 @@ const projectsData = [
     link: "https://www.figma.com/proto/CA0PTO9pATWMmpGaRjmF9v/Zura?node-id=0-1&t=Nvb4hGSJ5qWwtfAr-1"
   },
   {
+    image: "/beecon.png",
+    title: "BEECON",
+    year: "2026",
+    category: "UI/UX",
+    subtitle: "A desktop-first SaaS analytics platform that helps small businesses monitor performance, review transactions, generate reports, and respond to important alerts, all from a single, unified workspace.",
+    badge: ["Figma"],
+    link: "https://www.figma.com/proto/LWfXFGxopYt4xauUD8qGyE/BEECON?node-id=64-1480&t=O1s57yC5lLt4CpHL-1"
+  },
+  {
     image: "/saligra.png",
     title: "Saligra",
     year: "2026",
-    category: "Front-End",
+    category: "Web Dev",
     subtitle: "An intelligent borrower reliability and risk-scoring platform powered by the Model Context Protocol (MCP), evaluating creditworthiness through automated data analysis.",
     badge: ["React", "Tailwind CSS", "MCP Server", "Express", "TypeScript", "Node.js"],
     link: null
@@ -53,7 +62,7 @@ const projectsData = [
     image: "/scholaria.png",
     title: "Scholaria",
     year: "2026",
-    category: "Front-End",
+    category: "Web Dev",
     subtitle: "A smart scholarship recommendation platform that matches students with tailored academic opportunities based on eligibility criteria, streamlined applications, and real-time tracking.",
     badge: ["React", "Supabase", "Tailwind CSS"],
     link: null
@@ -64,7 +73,7 @@ export default function Projects() {
   const [selectedCategory, setSelectedCategory] = useState("All");
   const carouselRef = useRef(null);
 
-  const categories = ["All", "Front-End", "UI/UX"];
+  const categories = ["All", "Web Dev", "UI/UX"];
 
   const filteredProjects = selectedCategory === "All"
     ? projectsData

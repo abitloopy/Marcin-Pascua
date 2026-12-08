@@ -7,7 +7,7 @@ export default function ProjCard({
   subtitle, 
   year, 
   badge = [],
-  category = "Front-End",
+  category = "Web Dev",
   link = null
 }) {
   const [isExpanded, setIsExpanded] = useState(false);
