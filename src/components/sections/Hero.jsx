@@ -38,8 +38,8 @@ export default function Hero() {
             I’m <span className="text-[#637C50]">Marcin</span>
           </h1>
 
-          <p className="mt-5 md:mt-6 text-gray-800 text-[15px] sm:text-base md:text-[17px] font-normal leading-relaxed max-w-[460px]">
-            UI/UX Designer &amp; Aspiring Full-Stack Developer creating functional, responsive, and user-centered digital experiences.
+          <p className="mt-5 md:mt-6 text-gray-800 text-[15px] sm:text-base md:text-[17px] font-normal leading-relaxed max-w-[520px]">
+            UI/UX Designer &amp; Full-Stack Developer passionate about creating functional, responsive, and user-friendly digital experiences. I have a keen eye for design, paying close attention to visual details, consistency, and user experience while developing clean, efficient, and reliable web applications.
           </p>
 
           <div className="mt-7 md:mt-8">

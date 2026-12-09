@@ -102,7 +102,7 @@ export default function AboutMe() {
                         </p>
                       </div>
                       <span className="text-xs sm:text-sm text-gray-600 font-medium whitespace-nowrap">
-                        10/2026 - Present
+                        10/2026 - 12/2026
                       </span>
                     </div>
 

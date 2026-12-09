@@ -5,6 +5,15 @@ import SlideUpComponent from "../animations/SlideUpComponent";
 
 const projectsData = [
   {
+    image: "/chishore-pic.png",
+    title: "Chishore",
+    year: "2026",
+    category: "Web Dev",
+    subtitle: "Developed a responsive yacht booking website with a modern user interface, enabling users to explore luxury yachts, browse destinations, and book charter experiences through an intuitive and engaging frontend experience.",
+    badge: ["HTML", "CSS", "JavaScript", "React", "EmailJS"],
+    link: "https://chishore.vercel.app/"
+  },
+  {
     image: "/recap.png",
     title: "RECAP",
     year: "2026",
@@ -21,15 +30,6 @@ const projectsData = [
     subtitle: "Conducted an end-to-end UX case study and interactive Figma prototype for an AI-powered smart meal planner. Defined user personas, information architecture, and user flows to deliver personalized recipe recommendations tailored to dietary needs, creating an intuitive and accessible meal planning experience.",
     badge: ["Figma"],
     link: "https://www.figma.com/proto/GQsry4a2UP5MapALYoFhZU/Chew-App?node-id=0-1&t=pLlWUjMdpooUQjPd-1"
-  },
-  {
-    image: "/chishore-pic.png",
-    title: "Chishore",
-    year: "2026",
-    category: "Web Dev",
-    subtitle: "Developed a responsive yacht booking website with a modern user interface, enabling users to explore luxury yachts, browse destinations, and book charter experiences through an intuitive and engaging frontend experience.",
-    badge: ["HTML", "CSS", "JavaScript", "React"],
-    link: "https://chishore.vercel.app/"
   },
   {
     image: "/zura.png",

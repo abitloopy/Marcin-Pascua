@@ -107,7 +107,7 @@ export default function Header() {
       transition={{ duration: 0.8, ease: "easeOut" }}
       className="fixed top-4 md:top-6 left-1/2 z-[90] w-[92vw] sm:w-[90vw] md:w-max font-poppins"
     >
-      <header className="w-full bg-white/95 backdrop-blur-md shadow-[0_6px_30px_rgba(0,0,0,0.07)] border-0 rounded-full py-2.5 sm:py-3 px-4 pl-6 sm:pl-8 md:pl-9 pr-2.5 sm:pr-3 md:pr-3.5 flex items-center justify-between md:justify-center gap-7 sm:gap-8 md:gap-10 transition-all duration-300">
+      <header className="w-full bg-white/95 backdrop-blur-md shadow-[0_6px_30px_rgba(0,0,0,0.07)] border-0 rounded-full py-2.5 sm:py-3 md:py-3.5 pl-6 sm:pl-8 md:px-9 pr-2.5 sm:pr-3 flex items-center justify-between md:justify-center transition-all duration-300">
         
         {/* Desktop Navigation Links */}
         <div className="hidden md:flex items-center">
@@ -119,19 +119,6 @@ export default function Header() {
           />
         </div>
 
-        {/* Right: Resume Button (Desktop) */}
-        <div className="hidden md:flex items-center">
-          <a
-            href="/Marcin_Pascua_Resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 bg-[#637C50] text-white px-5 py-2 md:px-5.5 md:py-2 rounded-full font-semibold text-xs md:text-[13.5px] hover:bg-[#A1C680] hover:-translate-y-0.5 transition-all duration-300 shadow-xs shrink-0 cursor-pointer"
-          >
-            <span>Resume</span>
-            <i className="fa-solid fa-download text-[11px] md:text-xs"></i>
-          </a>
-        </div>
-
         {/* Mobile Navigation Header */}
         <div className="md:hidden flex items-center justify-between w-full">
           <a
@@ -141,23 +128,13 @@ export default function Header() {
           >
             Marcin Pascua
           </a>
-          <div className="flex items-center gap-2">
-            <a
-              href="/Marcin_Pascua_Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-[#637C50] text-white px-3.5 py-1 rounded-full text-xs font-semibold hover:bg-[#A1C680] transition-all duration-300 shadow-2xs"
-            >
-              Resume
-            </a>
-            <button 
-              className="w-8 h-8 bg-[#637C50] text-white rounded-full flex items-center justify-center text-xs hover:bg-[#A1C680] transition-colors cursor-pointer"
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              aria-label="Toggle navigation menu"
-            >
-              <i className={`fa-solid ${mobileMenuOpen ? 'fa-xmark' : 'fa-bars'}`}></i>
-            </button>
-          </div>
+          <button 
+            className="w-8 h-8 bg-[#637C50] text-white rounded-full flex items-center justify-center text-xs hover:bg-[#A1C680] transition-colors cursor-pointer"
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            aria-label="Toggle navigation menu"
+          >
+            <i className={`fa-solid ${mobileMenuOpen ? 'fa-xmark' : 'fa-bars'}`}></i>
+          </button>
         </div>
       </header>
 

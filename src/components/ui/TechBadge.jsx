@@ -50,6 +50,9 @@ export default function TechBadge({ name }) {
     if (t.includes("css")) {
       return <i className="fa-brands fa-css3-alt text-[#1572B6] text-[11px]"></i>;
     }
+    if (t.includes("emailjs")) {
+      return <i className="fa-solid fa-paper-plane text-[#F26522] text-[10px]"></i>;
+    }
     if (t.includes("javascript")) {
       return <i className="fa-brands fa-js text-[#F7DF1E] text-[11px]"></i>;
     }
