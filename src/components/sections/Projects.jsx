@@ -14,6 +14,15 @@ const projectsData = [
     link: "https://chishore.vercel.app/"
   },
   {
+    image: "/Herrola.png",
+    title: "Herrola Residences",
+    year: "2026",
+    category: "Web Dev",
+    subtitle: "Developed a responsive condominium residences website with a clean architectural interface, enabling prospective buyers to explore floor plans, preview interactive amenities, filter nearby BGC landmarks, and schedule private tours through an engaging, EmailJS-powered experience.",
+    badge: ["React", "TypeScript", "Tailwind CSS", "Vite", "EmailJS"],
+    link: "https://herrola.vercel.app"
+  },
+  {
     image: "/recap.png",
     title: "RECAP",
     year: "2026",
