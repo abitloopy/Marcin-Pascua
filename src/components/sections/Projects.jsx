@@ -23,6 +23,15 @@ const projectsData = [
     link: "https://www.kaja-recap.online/"
   },
   {
+    image: "/beecon.png",
+    title: "BEECON",
+    year: "2026",
+    category: "UI/UX",
+    subtitle: "A desktop-first SaaS analytics platform that helps small businesses monitor performance, review transactions, generate reports, and respond to important alerts, all from a single, unified workspace.",
+    badge: ["Figma"],
+    link: "https://www.figma.com/proto/LWfXFGxopYt4xauUD8qGyE/BEECON?node-id=64-1480&t=O1s57yC5lLt4CpHL-1"
+  },
+  {
     image: "/chew.png",
     title: "Chew!",
     year: "2026",
@@ -41,15 +50,6 @@ const projectsData = [
     link: "https://www.figma.com/proto/CA0PTO9pATWMmpGaRjmF9v/Zura?node-id=0-1&t=Nvb4hGSJ5qWwtfAr-1"
   },
   {
-    image: "/beecon.png",
-    title: "BEECON",
-    year: "2026",
-    category: "UI/UX",
-    subtitle: "A desktop-first SaaS analytics platform that helps small businesses monitor performance, review transactions, generate reports, and respond to important alerts, all from a single, unified workspace.",
-    badge: ["Figma"],
-    link: "https://www.figma.com/proto/LWfXFGxopYt4xauUD8qGyE/BEECON?node-id=64-1480&t=O1s57yC5lLt4CpHL-1"
-  },
-  {
     image: "/saligra.png",
     title: "Saligra",
     year: "2026",
@@ -65,7 +65,8 @@ const projectsData = [
     category: "Web Dev",
     subtitle: "A smart scholarship recommendation platform that matches students with tailored academic opportunities based on eligibility criteria, streamlined applications, and real-time tracking.",
     badge: ["React", "Supabase", "Tailwind CSS"],
-    link: null
+    link: null,
+    hidden: true
   },
   {
     image: "/beedget.png",
@@ -84,9 +85,11 @@ export default function Projects() {
 
   const categories = ["All", "Web Dev", "UI/UX"];
 
+  const visibleProjects = projectsData.filter((p) => !p.hidden);
+
   const filteredProjects = selectedCategory === "All"
-    ? projectsData
-    : projectsData.filter((p) => p.category === selectedCategory);
+    ? visibleProjects
+    : visibleProjects.filter((p) => p.category === selectedCategory);
 
   const handleCategoryChange = (category) => {
     setSelectedCategory(category);
